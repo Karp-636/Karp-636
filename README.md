@@ -1,8 +1,8 @@
-# Hi I'm Alana Karp 👋
+# Hi I'm Alana Karp 
 
-### ✨ Aspiring Software Engineer | Full-Stack Developer
+### Aspiring Software Engineer | Full-Stack Developer
 
-## 👩‍💼 About Me
+## About Me
 I'm a **Marine Corps Veteran** transitioning into software engineering. 
 - BBA Management from Colorado Mesa University
 - Full-Stack Software Engineer & AI Student at Code Platoon Student
@@ -11,7 +11,7 @@ I'm a **Marine Corps Veteran** transitioning into software engineering.
 
 - ---
 
-## 💻 Technical Skills
+## Technical Skills
 **Languages**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -32,23 +32,23 @@ I'm a **Marine Corps Veteran** transitioning into software engineering.
 
 - ---
 
-## 🚀 Projects
+## Projects
 
-### 💸 Basic Budgeting (Personal Project)
+### Basic Budgeting (Personal Project)
 A full-stack budgeting application designed to help users manage their income, plan expenses, track transactions, and monitor their finanial goals.
 
 **Technologies:** REACT, JavaScript, Django, Django REST Framework, PostgreSQL, Docker, AWS, Plaid API
 
 [View Repository](https://github.com/Karp-636/Personal_Project/tree/feat/deploy_ec2_up)
 
-### ⭐ STAR Civilian (Code Platoon Capstone Group Project)
+### STAR Civilian (Code Platoon Capstone Group Project)
 A veteran-focused application designed to help translate military experience into civilian career opportunities and develop STAR interview responses.
 
 **Technologies:** Python, Django, React, JavaScript, REST APIs, LLM Integration (Claude API / Anthropic), Data.gov API, O*NET API, Docker, AWS 
 
 [View Repository](https://github.com/STAR-Civilian/Group1-Project)
 
-## 🎮 Pokémon Guessing Game
+## Pokémon Guessing Game
 An interactive, Pokémon-themed number guessing game where players use clues to identify the correct number. Provides "Too High" and "Too Low" hints to guide players toward the answer.
 
 **Technologies:** HTML5, CSS3, JavaScript
@@ -56,7 +56,7 @@ An interactive, Pokémon-themed number guessing game where players use clues to 
 [View Repository](https://github.com/Karp-636/Pokemon-Guessing-Game)
 
 
-### 🍦 Ice Cream & Freezers
+### Ice Cream & Freezers
 
 A Python object-oriented programming project simulating an ice cream production and freezing system. Implements class inheritance, composition, and object behavior to manage ice cream batches through different freezing stages.
 
