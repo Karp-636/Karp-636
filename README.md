@@ -56,13 +56,7 @@ An interactive, Pokémon-themed number guessing game where players use clues to 
 [View Repository](https://github.com/Karp-636/Pokemon-Guessing-Game)
 
 
-### Ice Cream & Freezers
 
-A Python object-oriented programming project simulating an ice cream production and freezing system. Implements class inheritance, composition, and object behavior to manage ice cream batches through different freezing stages.
-
-**Concepts & Technologies:** Python, OOP, Inheritance, Composition, Polymorphism, Unit Testing
-
-[View Repository](https://github.com/Karp-636/ice-cream-and-freezers)
 
 
 
