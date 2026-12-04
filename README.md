@@ -39,7 +39,7 @@ A full-stack budgeting application designed to help users manage their income, p
 
 **Technologies:** REACT, JavaScript, Django, Django REST Framework, PostgreSQL, Docker, AWS, Plaid API
 
-[View Repository](https://github.com/Karp-636/Personal_Project/tree/feat/deploy_ec2_up)
+[View Repository](https://github.com/Karp-636/Basic-Budgeting-App)
 
 ### STAR Civilian (Code Platoon Capstone Group Project)
 A veteran-focused application designed to help translate military experience into civilian career opportunities and develop STAR interview responses.
